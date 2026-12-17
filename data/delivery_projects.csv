@@ -1,0 +1,16 @@
+project_id,account_id,project_manager,phase,planned_go_live,actual_go_live,last_update,scope_doc
+P01,A001,Sofia,Data migration,2026-12-21,,2026-12-11,yes
+P02,A002,Sofia,Training,2027-01-12,,2026-12-12,yes
+P03,A003,Luca,Configuration,2026-12-01,,2026-12-09,yes
+P04,A004,Luca,Kickoff,2027-02-15,,2026-11-20,yes
+P05,A005,Aiko,Configuration,2027-02-01,,2026-12-10,
+P06,A006,Sofia,Hypercare,2026-11-16,2026-11-18,2026-12-08,yes
+P07,A007,,Kickoff,2027-03-01,,2026-12-02,yes
+P08,A008,Aiko,Data migration,2027-01-25,,2026-12-13,yes
+P09,A009,Luca,Go-live,2026-12-15,,2026-12-14,yes
+P10,A010,Aiko,Live,2026-07-01,2026-07-08,2026-08-05,yes
+P11,A011,Luca,Live,2026-04-15,2026-04-20,2026-05-20,yes
+P12,A013,Sofia,Training,2026-12-05,,2026-12-12,yes
+P13,A099,Luca,Configuration,2027-01-30,,2026-12-10,yes
+P14,A014,Aiko,Live,2026-03-25,2026-03-30,2026-04-28,yes
+P15,A016,Sofia,Live,2026-01-10,2026-01-15,2026-02-12,yes

@@ -1,0 +1,21 @@
+response_id,account_id,survey,score,comment,submitted,followed_up
+R01,A006,Q4-2026,3,Reports are slow and support takes days to answer,2026-12-01,no
+R02,A006,Q4-2026,5,Group booking flow is confusing for new staff,2026-12-02,no
+R03,A006,Q4-2026,8,,2026-12-03,no
+R04,A006,Q4-2026,9,Big step up from spreadsheets,2026-12-03,no
+R05,A010,Q4-2026,10,Proposals take minutes now,2026-11-28,no
+R06,A010,Q4-2026,9,,2026-11-29,no
+R07,A010,Q4-2026,7,,2026-12-01,no
+R08,A011,Q4-2026,9,,2026-11-30,no
+R09,A013,Q4-2026,4,Training dates moved twice,2026-12-04,yes
+R10,A013,Q4-2026,7,,2026-12-05,no
+R11,A014,Q4-2026,10,Deposits are finally tracked properly,2026-11-27,no
+R12,A014,Q4-2026,9,,2026-11-28,no
+R13,A014,Q4-2026,8,,2026-12-02,no
+R14,A016,Q4-2026,10,,2026-11-29,no
+R15,A016,Q4-2026,6,Would like a mobile view for banquet managers,2026-12-01,yes
+R16,A002,Q4-2026,8,,2026-12-06,no
+R17,A002,Q4-2026,9,Project team answers fast,2026-12-07,no
+R18,A001,Q4-2026,7,,2026-12-08,no
+R19,A001,Q4-2026,9,,2026-12-09,no
+R20,A003,Q4-2026,6,Go-live date keeps slipping,2026-12-12,no

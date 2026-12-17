@@ -1,0 +1,17 @@
+account_id,account_name,region,segment,properties,arr_eur,contract_signed,cs_owner
+A001,Harbourline Hotels,Europe,Hotel group,12,96000,2026-05-04,Claire
+A002,Saffron Coast Resorts,Middle East,Hotel group,9,81000,2026-06-15,Omar
+A003,Maison Verger,Europe,Independent,1,9000,2026-09-01,Claire
+A004,Northgate Conference Centre,Europe,Venue,1,14000,2026-08-10,Claire
+A005,Lotus Bay Hotels,Asia,Hotel group,6,52000,2026-07-20,Mei
+A006,Kestrel Urban Stays,US,Hotel group,14,118000,2026-04-02,Jordan
+A007,Alpenrose Lodge,Europe,Independent,1,8000,2026-10-05,Claire
+A008,Desert Pearl Hotels,Middle East,Hotel group,7,63000,2026-09-14,Omar
+A009,Riverside Events Hall,US,Venue,1,12000,2026-06-01,Jordan
+A010,Coral Reef Retreats,Asia,Hotel group,5,41000,2026-03-10,Mei
+A011,Old Mill Inn,Europe,Independent,1,7000,2026-02-02,Claire
+A012,Skyline Business Hotels,Asia,Hotel group,8,70000,2026-11-23,Mei
+A013,Grand Atrium Venues,US,Venue,3,29000,2026-05-18,Jordan
+A014,Cedar & Stone Hotels,Middle East,Hotel group,4,38000,2026-01-12,Omar
+A015,Bluewater Marina Hotel,Europe,Independent,1,9500,2026-12-10,Claire
+A016,Lantern Quarter Hotels,Asia,Hotel group,3,27000,2025-11-03,Mei
